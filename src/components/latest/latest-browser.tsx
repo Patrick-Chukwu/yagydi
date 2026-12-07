@@ -1,9 +1,9 @@
 "use client";
 
 import { useRef, useState, type KeyboardEvent } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { NewsCard } from "@/components/sections/news-card";
-import { ImagePlaceholder } from "@/components/ui/image-placeholder";
 import { postCategories, type Post } from "@/content/posts";
 import { formatDisplayDate } from "@/lib/format-date";
 import { cn, focusRing } from "@/lib/utils";
@@ -106,7 +106,7 @@ export function LatestBrowser({ posts }: LatestBrowserProps) {
                   excerpt={post.excerpt}
                   href={`/latest/${post.slug}`}
                   date={formatDisplayDate(post.date)}
-                  imageLabel={post.imageLabel}
+                  image={post.image}
                 />
               </li>
             ))}
@@ -157,7 +157,14 @@ function FeaturedPost({ post }: { post: Post }) {
         href={`/latest/${post.slug}`}
         className={cn("grid text-foreground no-underline md:grid-cols-2", focusRing)}
       >
-        <ImagePlaceholder label={post.imageLabel} className="rounded-none" />
+        <Image
+          src={post.image}
+          alt={post.title}
+          width={800}
+          height={600}
+          sizes="(min-width: 768px) 50vw, 100vw"
+          className="aspect-[4/3] h-full w-full object-cover"
+        />
         <div className="flex min-w-0 flex-col p-6 sm:p-8">
           <p className="text-sm font-bold text-wisteria-700">{post.category}</p>
           <p className="mt-2 text-sm font-semibold text-neutral-80">

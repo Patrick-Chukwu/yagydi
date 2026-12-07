@@ -64,7 +64,7 @@ async function PostContent({ params }: PostPageProps) {
           { label: "Latest", href: "/latest" },
           { label: post.title },
         ]}
-        imageLabel={post.imageLabel}
+        image={{ src: post.image, alt: post.title }}
       />
       <Section background="white" labelledBy="post-body-heading">
         <Container>
