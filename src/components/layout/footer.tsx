@@ -8,6 +8,7 @@ import { DecorativeCircles } from "@/components/ui/decorative-circles";
 import { Logo } from "@/components/ui/logo";
 import { SDGBadge } from "@/components/ui/sdg-badge";
 import { footerNav } from "@/content/navigation";
+import { rcNumber } from "@/content/organisation";
 import { site } from "@/content/site";
 import { cn, focusRingOnDark } from "@/lib/utils";
 
@@ -126,8 +127,7 @@ export function Footer({ logoReady }: FooterProps) {
               |
             </li>
             <li>
-              {/* TODO: replace with real content */}
-              Registered NGO in Nigeria [RC number PLACEHOLDER]
+              Registered NGO in Nigeria, RC {rcNumber}
             </li>
             {privacy ? (
               <>

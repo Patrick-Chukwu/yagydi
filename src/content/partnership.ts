@@ -1,20 +1,15 @@
+import { collaborators } from "./team";
+
 export type PartnerLogo = {
   name: string;
   src: string | null;
-  placeholder: true;
 };
 
-// TODO: replace with real content
-export const partnerLogos = [
-  { name: "Partner 1", src: null, placeholder: true },
-  { name: "Partner 2", src: null, placeholder: true },
-  { name: "Partner 3", src: null, placeholder: true },
-  { name: "Partner 4", src: null, placeholder: true },
-  { name: "Partner 5", src: null, placeholder: true },
-  { name: "Partner 6", src: null, placeholder: true },
-  { name: "Partner 7", src: null, placeholder: true },
-  { name: "Partner 8", src: null, placeholder: true },
-] as const satisfies readonly PartnerLogo[];
+/** Partner logos come from `collaborators` in ./team.ts, so they are listed only once. */
+export const partnerLogos: readonly PartnerLogo[] = collaborators.map((collaborator) => ({
+  name: collaborator.name,
+  src: collaborator.logo,
+}));
 
 export const partnership = {
   heading: "Partnership",

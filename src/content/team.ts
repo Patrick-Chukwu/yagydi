@@ -152,7 +152,21 @@ export const teamMembers: readonly TeamMember[] = [
  * Partner / collaborator logos. The "Collaborators" heading is hidden while this is empty.
  * Example: { name: "University of Ilorin", logo: "/images/collaborators/unilorin.png", href: "https://unilorin.edu.ng" }
  */
-export const collaborators: readonly Collaborator[] = [];
+export const collaborators: readonly Collaborator[] = [
+  { name: "Skills Builder Partnership", logo: "/images/partner1.png" },
+  { name: "Affinity Innovative Hub", logo: "/images/partner2.png" },
+  { name: "Biuda", logo: "/images/partner3.png" },
+  { name: "Audible Voices Education and Leadership Development Initiative", logo: "/images/partner4.png" },
+  { name: "Community Impacts International", logo: "/images/partner5.png" },
+  { name: "Rainbowmed Diagnostic Services Limited (RDSL)", logo: "/images/partner6.png" },
+  { name: "SpoTech", logo: "/images/partner7.png" }, // TODO: verify spelling of name
+  { name: "Onífàárí", logo: "/images/partner8.png" },
+  // TODO: add organisation name — logo has no text (two faces and a hand)
+  { name: "Partner organisation", logo: "/images/partner9.png" },
+  { name: "Skill4Youth", logo: "/images/partner10.png" },
+  { name: "Kopa Sabi", logo: "/images/partner11.png" }, // TODO: verify name
+  { name: "Valuemast Global", logo: "/images/partner12.png" },
+];
 
 export function membersOf(group: TeamGroupId) {
   return teamMembers.filter((member) => member.group === group);

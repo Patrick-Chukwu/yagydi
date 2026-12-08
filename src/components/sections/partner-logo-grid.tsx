@@ -16,11 +16,10 @@ export function PartnerLogoGrid({ partners = partnerLogos, className }: PartnerL
           key={partner.name}
           className="overflow-hidden rounded-2xl border border-lavender-100 bg-white grayscale transition duration-300 hover:grayscale-0 focus-within:grayscale-0 motion-reduce:transition-none"
         >
-          {/* TODO: replace with real content */}
           {partner.src ? (
             <Image
               src={partner.src}
-              alt={partner.name}
+              alt={`${partner.name} logo`}
               width={320}
               height={160}
               sizes="(min-width: 640px) 25vw, 50vw"

@@ -5,6 +5,9 @@
 
 export const officialName = "The Young and Gifted Youth Development Initiative";
 
+/** Corporate Affairs Commission (CAC) registration number. */
+export const rcNumber = "7389452";
+
 export const phone = {
   /** Human-readable form shown on the site. */
   display: "+234 906 530 1516",
