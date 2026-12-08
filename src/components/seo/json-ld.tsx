@@ -1,4 +1,5 @@
 import type { Post } from "@/content/posts";
+import { phone } from "@/content/organisation";
 import { site } from "@/content/site";
 import { absoluteUrl } from "@/lib/site-url";
 
@@ -22,6 +23,13 @@ export function OrganizationJsonLd() {
     url: absoluteUrl("/"),
     logo: absoluteUrl(site.logo.src),
     slogan: site.tagline,
+    telephone: phone.e164,
+    contactPoint: {
+      "@type": "ContactPoint",
+      telephone: phone.e164,
+      contactType: "customer support",
+      areaServed: "NG",
+    },
     description: site.brandStatement,
     sameAs: site.socials.map((social) => social.href),
     areaServed: [

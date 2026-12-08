@@ -197,7 +197,7 @@ export function DonateExperience() {
         <aside className="min-w-0 rounded-3xl border border-lavender-100 bg-white p-5 sm:p-6">
           <h2 className="text-2xl text-wisteria-900">Bank transfer</h2>
           <p className="mt-3 text-base leading-relaxed text-neutral-80">
-            These bank details are placeholders, not a real account. Do not transfer money to them.
+            You can give directly by bank transfer to our official account.
           </p>
           <dl className="mt-5 space-y-4">
             <div>

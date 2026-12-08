@@ -1,3 +1,5 @@
+import { phone } from "./organisation";
+
 export const sdgs = [
   { id: 3, name: "Good Health and Well-being" },
   { id: 4, name: "Quality Education" },
@@ -27,7 +29,8 @@ export function sdgById(id: SdgId) {
 // TODO: replace with real content
 export const contact = {
   email: "hello@ynginitiative.org, ynginitiative@gmail.com",
-  phone: "+2349065301561",
+  phone: phone.display,
+  phoneHref: phone.href,
   address: "LiyaGold Building, Tanke Rd, opposite BOVAS Filling Station, Oke Odo, Ilorin 240102, Kwara State, Nigeria.",
 } as const;
 

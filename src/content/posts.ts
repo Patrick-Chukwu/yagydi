@@ -1,5 +1,4 @@
 export const postCategories = ["News", "Story", "Event", "Blog"] as const;
-
 export type PostCategory = (typeof postCategories)[number];
 
 export type Post = {

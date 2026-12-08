@@ -1,3 +1,5 @@
+import { bankAccount } from "./organisation";
+
 export type GiftFrequency = "once" | "monthly";
 export type GiftCurrency = "NGN" | "USD";
 
@@ -38,12 +40,7 @@ export const suggestedAmounts = {
   ],
 } as const satisfies Record<GiftCurrency, readonly { amount: number; impact: string }[]>;
 
-// TODO: replace with real content
-export const bankTransfer = {
-  bankName: "[Bank name]",
-  accountName: "[Account name]",
-  accountNumber: "[0000000000]",
-} as const;
+export const bankTransfer = bankAccount;
 
 // TODO: replace with real content
 export const moneyBreakdown = [

@@ -65,7 +65,7 @@ export default function ContactPage() {
                 <li className="flex items-start gap-3">
                   <Phone aria-hidden="true" className="mt-1 size-5 shrink-0 text-wisteria-700" />
                   {phonePublished ? (
-                    <a href={`tel:${site.contact.phone}`} className={cn("break-words font-semibold", focusRing)}>
+                    <a href={site.contact.phoneHref} className={cn("break-words font-semibold", focusRing)}>
                       {site.contact.phone}
                     </a>
                   ) : (

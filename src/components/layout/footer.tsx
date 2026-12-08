@@ -94,7 +94,9 @@ export function Footer({ logoReady }: FooterProps) {
               </li>
               <li className="flex items-start gap-3">
                 <Phone aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-orange-40" />
-                <span className="min-w-0 break-words">{site.contact.phone}</span>
+                <a href={site.contact.phoneHref} className="min-w-0 break-words hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-solid focus-visible:outline-orange-100">
+                  {site.contact.phone}
+                </a>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-orange-40" />
