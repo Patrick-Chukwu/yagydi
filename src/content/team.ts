@@ -118,7 +118,7 @@ export const teamMembers: readonly TeamMember[] = [
   {
     // TODO: add name and photo for the Kwara State coordinator
     id: "kwara-coordinator",
-    name: "Seyi",
+    name: "Seyi Ogbonlaiye",
     role: "Programmes Coordinator",
     location: "Kwara State",
     group: "coordinators",
